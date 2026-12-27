@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> 金融技能已迁至 [wangyiyang/skills](https://github.com/wangyiyang/skills)，后续更新和问题反馈请前往新仓库。
+> 安装命令：`npx skills add wangyiyang/skills --skill asymmetric-grid-strategy`。也可下载[分发包](https://github.com/wangyiyang/skills/blob/main/packages/asymmetric-grid-strategy.skill)。下文保留迁移前的说明。
+
 # fin-agent-skills
 
 金融 Agent Skills 集合。
